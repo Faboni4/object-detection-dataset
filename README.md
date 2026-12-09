@@ -11,7 +11,7 @@ A 2D bounding-box object detection dataset of fruits annotated in **CVAT**. This
 ---
 
 ## Annotation Preview
-![CVAT Fruit Detection Preview](examples/preview.png)
+![CVAT Fruit Detection Preview](examples/image-detection-screenshot.png)
 
 ---
 
@@ -21,6 +21,6 @@ Full quality-control rules are documented in [`docs/annotation_guide.md`](docs/a
 ---
 
 ## Repository Structure
-* `data/instances_default.json` — Standard COCO 1.0 JSON export containing image metadata, category IDs, and `[x, y, width, height]` bounding-box coordinates.
-* `docs/annotation_guide.md` — Complete Guideline specification and quality checklist.
-* `examples/preview.png` — Visual screenshot of annotated bounding boxes inside CVAT.
+* `data/instances_default.json`  Standard COCO 1.0 JSON export containing image metadata, category IDs, and `[x, y, width, height]` bounding-box coordinates.
+* `docs/annotation_guide.md`  Complete Guideline specification and quality checklist.
+* `examples/preview.png`  Visual screenshot of annotated bounding boxes inside CVAT.
